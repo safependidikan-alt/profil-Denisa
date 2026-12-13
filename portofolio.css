@@ -1,0 +1,7 @@
+.body {
+    min-height: 2000px;
+}
+.jumbotron {
+    background-color: #E6E6FA;
+    border-radius: 0.3rem;
+}
